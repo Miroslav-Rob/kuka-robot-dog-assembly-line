@@ -1,0 +1,9 @@
+# KUKA Sim specific
+*.bak
+*.tmp
+_temp/
+user_settings/
+
+# OS specific
+.DS_Store
+Thumbs.db
